@@ -1,2 +1,19 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Generated build files
+build/
+dist/
+target/
+*.class
+
+# NetBeans private settings
+nbproject/private/
+
+# IntelliJ settings
+.idea/
+*.iml
+
+# Environment variables
+.env
+.env.local
+
+# Log files
+*.log
